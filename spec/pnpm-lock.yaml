@@ -31,8 +31,8 @@ importers:
         specifier: 1.18.0
         version: 1.18.0
       '@typespec/rest':
-        specifier: 0.84.0
-        version: 0.84.0(@typespec/compiler@1.11.0(@types/node@24.5.2))(@typespec/http@1.14.0(@typespec/compiler@1.11.0(@types/node@24.5.2)))
+        specifier: 0.88.0
+        version: 0.88.0(@typespec/compiler@1.11.0(@types/node@24.5.2))(@typespec/http@1.14.0(@typespec/compiler@1.11.0(@types/node@24.5.2)))
 
 packages:
 
@@ -285,12 +285,12 @@ packages:
   '@typespec/prettier-plugin-typespec@1.18.0':
     resolution: {integrity: sha512-ZPVoTECVfh+3PA1F+EcWMlG8rK8TL/lm77O3kXeJsYUt4AhN9moXiI+dJmPB3AvWGnKNSIUCz6qZFbTRtc/45Q==}
 
-  '@typespec/rest@0.84.0':
-    resolution: {integrity: sha512-9s5dDfRoHRPdtbVvkBasUx/RnMvwWMTuXRieSQDEji4gWGgxVu4Zt4MiEEKSfQrkMr3Aw0QjRCSxBxjMCHIOmA==}
+  '@typespec/rest@0.88.0':
+    resolution: {integrity: sha512-xWJ+bZ5AEe+PGrzyjqBamaBqpgdCHDygJIPX9HP9NAFfwPoompuMV1WqohDEkH7htFs06vECWQ+UeX8cU5bcwg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@typespec/compiler': ^1.14.0
-      '@typespec/http': ^1.14.0
+      '@typespec/compiler': ^1.18.0
+      '@typespec/http': ^1.18.0
 
   ajv-draft-04@1.0.0:
     resolution: {integrity: sha512-mv00Te6nmYbRp5DCwclxtt7yV/joXJPGS7nM+97GdxvuttCOfgI3K4U25zboyeX0O+myI8ERluxQe5wljMmVIw==}
@@ -833,7 +833,7 @@ snapshots:
     dependencies:
       prettier: 3.10.1
 
-  '@typespec/rest@0.84.0(@typespec/compiler@1.11.0(@types/node@24.5.2))(@typespec/http@1.14.0(@typespec/compiler@1.11.0(@types/node@24.5.2)))':
+  '@typespec/rest@0.88.0(@typespec/compiler@1.11.0(@types/node@24.5.2))(@typespec/http@1.14.0(@typespec/compiler@1.11.0(@types/node@24.5.2)))':
     dependencies:
       '@typespec/compiler': 1.11.0(@types/node@24.5.2)
       '@typespec/http': 1.14.0(@typespec/compiler@1.11.0(@types/node@24.5.2))
